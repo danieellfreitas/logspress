@@ -1,0 +1,9 @@
+# Arquivos e diretórios ignorados no pacote de distribuição e no deploy para o WordPress.org
+README.md
+docs/
+.git
+.gitignore
+.gitattributes
+.distignore
+.DS_Store
+Thumbs.db

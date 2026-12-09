@@ -1,0 +1,172 @@
+/* LogsPress admin */
+
+.logspress-muted {
+	color: #646970;
+	font-size: 12px;
+}
+
+.logspress-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.6;
+	text-decoration: none;
+	white-space: nowrap;
+	vertical-align: middle;
+}
+
+a.logspress-badge:hover,
+a.logspress-badge:focus {
+	filter: brightness(0.95);
+}
+
+.logspress-sev-info,
+.logspress-status-good {
+	background: #e7f5ea;
+	color: #1a5e2a;
+}
+
+.logspress-sev-notice {
+	background: #e5f0fa;
+	color: #0a4b78;
+}
+
+.logspress-sev-warning,
+.logspress-status-warning {
+	background: #fcf0d9;
+	color: #7a4b00;
+}
+
+.logspress-sev-critical,
+.logspress-status-critical {
+	background: #fbe3e4;
+	color: #8a1f24;
+}
+
+.logspress-filters input[type="date"] {
+	vertical-align: middle;
+}
+
+.wp-list-table.logs .column-created_at { width: 150px; }
+.wp-list-table.logs .column-severity { width: 90px; }
+.wp-list-table.logs .column-event { width: 170px; }
+.wp-list-table.logs .column-object { width: 180px; }
+.wp-list-table.logs .column-user { width: 130px; }
+.wp-list-table.logs .column-ip { width: 120px; }
+
+/* Detail */
+
+.logspress-detail {
+	max-width: 1000px;
+	margin-bottom: 24px;
+}
+
+.logspress-detail th {
+	width: 160px;
+	font-weight: 600;
+}
+
+.logspress-change {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	padding: 8px 16px 16px;
+	margin-bottom: 16px;
+	overflow-x: auto;
+}
+
+.logspress-change h3 {
+	margin: 8px 0 12px;
+}
+
+.logspress-change table.diff {
+	width: 100%;
+	border-collapse: collapse;
+	table-layout: fixed;
+}
+
+.logspress-change table.diff td,
+.logspress-change table.diff th {
+	padding: 2px 8px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	white-space: pre-wrap;
+	word-break: break-word;
+	vertical-align: top;
+}
+
+.logspress-change table.diff .diff-deletedline,
+.logspress-change table.diff .diff-deletedline del {
+	background: #fbe3e4;
+}
+
+.logspress-change table.diff .diff-addedline,
+.logspress-change table.diff .diff-addedline ins {
+	background: #e7f5ea;
+}
+
+.logspress-change table.diff del {
+	background: #f5b5b8;
+	text-decoration: none;
+}
+
+.logspress-change table.diff ins {
+	background: #a8dfb4;
+	text-decoration: none;
+}
+
+.logspress-linediff,
+.logspress-json,
+.logspress-sidebyside pre {
+	margin: 0;
+	padding: 8px;
+	background: #f6f7f7;
+	font-size: 12px;
+	line-height: 1.5;
+	white-space: pre-wrap;
+	word-break: break-word;
+	max-height: 600px;
+	overflow: auto;
+}
+
+.logspress-linediff span {
+	display: block;
+}
+
+.logspress-linediff .add { background: #e7f5ea; }
+.logspress-linediff .del { background: #fbe3e4; }
+.logspress-linediff .hunk { color: #646970; }
+
+.logspress-sidebyside {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 12px;
+}
+
+/* Health */
+
+.logspress-health-summary {
+	display: flex;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.logspress-health {
+	margin-top: 16px;
+	max-width: 1200px;
+}
+
+.logspress-health td:first-child {
+	width: 90px;
+}
+
+@media screen and (max-width: 782px) {
+	.logspress-sidebyside {
+		grid-template-columns: 1fr;
+	}
+
+	.logspress-detail th {
+		width: auto;
+	}
+}
